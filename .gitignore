@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+env/
+
+# Docker
+*.log
+*.pid
+
+# Credentials
+.env
+cred.json
+
+# Models (kalau besar & bukan public)
+*.pkl

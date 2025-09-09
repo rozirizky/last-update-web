@@ -1,0 +1,10 @@
+gspread
+oauth2client
+pandas
+requests
+beautifulsoup4
+python-dateutil
+dateparser
+joblib
+faker
+scikit-learn
